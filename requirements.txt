@@ -1,0 +1,11 @@
+# Dépendances du Bot Discord Python
+discord.py>=2.6.0
+python-dotenv>=1.0.0
+
+# Serveur web pour le statut
+flask>=3.0.0
+waitress>=3.0.0
+
+# Dépendances additionnelles pour la robustesse
+aiohttp>=3.8.0
+psutil>=5.9.0
